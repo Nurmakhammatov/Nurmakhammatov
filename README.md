@@ -1,10 +1,12 @@
-
-
 <!---
 Nurmakhammatov/Nurmakhammatov is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
 --->
-<p align="center"><a href="https://github.com/anuraghazra/github-readme-stats">
-<!--   <img src="https://github-readme-stats.vercel.app/api?username=Nurmakhammatov&show_icons=true&include_all_commits=true&line_height=33&count_private=true&theme=merko" /> -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Nurmakhammatov&langs_count=4&count_private=true&theme=merko" />
-</a></p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/merko/0-profile-details.svg" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/merko/3-stats.svg" height="180" />
+  <img src="./profile-summary-card-output/merko/1-repos-per-language.svg" height="180" />
+  <img src="./profile-summary-card-output/merko/2-most-commit-language.svg" height="180" />
+</p>
